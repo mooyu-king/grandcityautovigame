@@ -1,4 +1,4 @@
-const cacheName = "city-playbook-ff8ff9ebafbc";
+const cacheName = "city-playbook-292a41ecc6f5";
 const essentials = ["/", "/guides/gta-vi/", "/city-playbook-logo.webp", "/offline.html"];
 
 self.addEventListener("install", event => {
