@@ -1,5 +1,5 @@
-const cacheName = "city-playbook-261365c6ac29";
-const essentials = ["/", "/guides/gta-vi/", "/city-playbook-logo.webp", "/offline.html"];
+const cacheName = "city-playbook-261365c6ac29-footer-746e12ffbc";
+const essentials = ["/footer-games-scroll-746e12ffbc.css","/footer-games-scroll-746e12ffbc.js","/", "/guides/gta-vi/", "/city-playbook-logo.webp", "/offline.html"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(essentials)));
