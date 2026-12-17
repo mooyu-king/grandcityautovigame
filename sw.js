@@ -1,5 +1,5 @@
-const cacheName = "city-playbook-509546464309-footer-a291d4bfec";
-const essentials = ["/footer-games-scroll-a291d4bfec.css","/footer-games-scroll-a291d4bfec.js","/", "/guides/gta-vi/", "/city-playbook-logo.webp", "/offline.html"];
+const cacheName = "city-playbook-509546464309-footer-a291d4bfec-footer-4b0aa4f1c40e";
+const essentials = ["/footer-games-scroll-4b0aa4f1c40e.css","/footer-games-scroll-4b0aa4f1c40e.js","/footer-games-scroll-a291d4bfec.css","/footer-games-scroll-a291d4bfec.js","/", "/guides/gta-vi/", "/city-playbook-logo.webp", "/offline.html"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(essentials)));
