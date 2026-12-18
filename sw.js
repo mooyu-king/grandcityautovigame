@@ -1,4 +1,4 @@
-const cacheName = "city-playbook-509546464309-footer-a291d4bfec-footer-4b0aa4f1c40e-footer-cbd6ef32889c";
+const cacheName = "city-playbook-509546464309-footer-a291d4bfec-footer-4b0aa4f1c40e-footer-cbd6ef32889c-arcade-dffa7e7a1c";
 const essentials = ["/footer-games-scroll-cbd6ef32889c.css","/footer-games-scroll-cbd6ef32889c.js","/footer-games-scroll-4b0aa4f1c40e.css","/footer-games-scroll-4b0aa4f1c40e.js","/footer-games-scroll-a291d4bfec.css","/footer-games-scroll-a291d4bfec.js","/", "/guides/gta-vi/", "/city-playbook-logo.webp", "/offline.html"];
 
 self.addEventListener("install", event => {
